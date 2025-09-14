@@ -1,0 +1,19 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.egg-info
+
+# Envs / secrets
+.env
+.venv/
+.env.local
+
+# OS
+.DS_Store
+
+# Streamlit
+.streamlit/
+
+# Model caches (optional)
+.cache/
+.huggingface/
